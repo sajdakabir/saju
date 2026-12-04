@@ -10,6 +10,14 @@ import { useTheme } from '@/hooks/useTheme';
 
 const contributions = [
   {
+    name: 'Pangolin',
+    description: 'Networking and security platform providing secure access to apps, infrastructure, and AI workloads',
+    prs: [
+      { title: 'Show a fallback cursor for browser VNC sessions', url: 'https://github.com/fosrl/pangolin/pull/4234' }
+    ],
+    date: '2026'
+  },
+  {
     name: 'FastMCP',
     description: 'The fast, Pythonic way to build MCP servers and clients',
     prs: [
