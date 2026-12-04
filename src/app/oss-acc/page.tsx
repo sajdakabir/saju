@@ -10,6 +10,15 @@ import { useTheme } from '@/hooks/useTheme';
 
 const contributions = [
   {
+    name: 'ARTEX',
+    description: 'Self-hosted, model-agnostic AI system for autonomous penetration testing with evidence-backed findings',
+    prs: [
+      { title: 'Record task target gate changes in activity history', url: 'https://github.com/BaaRai/ARTEX/pull/816' },
+      { title: 'Docs: clarify v0.7.0 startup behavior during restore rehearsals', url: 'https://github.com/BaaRai/ARTEX/pull/818' }
+    ],
+    date: '2026'
+  },
+  {
     name: 'FastMCP',
     description: 'The fast, Pythonic way to build MCP servers and clients',
     prs: [
