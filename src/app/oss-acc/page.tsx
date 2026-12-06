@@ -8,12 +8,19 @@ import ThemeToggle from '@/components/ThemeToggle';
 import ThemeWave from '@/components/ThemeWave';
 import { useTheme } from '@/hooks/useTheme';
 
-const contributions = [
+type Contribution = {
+  name: string;
+  description: string;
+  prs: { title: string; url: string; merged?: boolean }[];
+  date: string;
+};
+
+const contributions: Contribution[] = [
   {
     name: 'Pangolin',
     description: 'Networking and security platform providing secure access to apps, infrastructure, and AI workloads',
     prs: [
-      { title: 'Show a fallback cursor for browser VNC sessions', url: 'https://github.com/fosrl/pangolin/pull/4234' }
+      { title: 'Show a fallback cursor for browser VNC sessions', url: 'https://github.com/fosrl/pangolin/pull/4234', merged: true }
     ],
     date: '2026'
   },
@@ -21,8 +28,8 @@ const contributions = [
     name: 'ARTEX',
     description: 'Self-hosted, model-agnostic AI system for autonomous penetration testing with evidence-backed findings',
     prs: [
-      { title: 'Record task target gate changes in activity history', url: 'https://github.com/BaaRai/ARTEX/pull/816' },
-      { title: 'Docs: clarify v0.7.0 startup behavior during restore rehearsals', url: 'https://github.com/BaaRai/ARTEX/pull/818' }
+      { title: 'Record task target gate changes in activity history', url: 'https://github.com/BaaRai/ARTEX/pull/816', merged: true },
+      { title: 'Docs: clarify v0.7.0 startup behavior during restore rehearsals', url: 'https://github.com/BaaRai/ARTEX/pull/818', merged: true }
     ],
     date: '2026'
   },
@@ -30,7 +37,7 @@ const contributions = [
     name: 'FastMCP',
     description: 'The fast, Pythonic way to build MCP servers and clients',
     prs: [
-      { title: 'Enhancement: configure token introspection audiences', url: 'https://github.com/PrefectHQ/fastmcp/pull/5461' }
+      { title: 'Enhancement: configure token introspection audiences', url: 'https://github.com/PrefectHQ/fastmcp/pull/5461', merged: true }
     ],
     date: '2026'
   },
@@ -38,7 +45,7 @@ const contributions = [
     name: 'n8n',
     description: 'Workflow automation platform for connecting apps and building automations with a node-based editor',
     prs: [
-      { title: 'Fix(OpenAI Node): Convert binary stream to buffer before FormData append', url: 'https://github.com/n8n-io/n8n/pull/26530' }
+      { title: 'Fix(OpenAI Node): Convert binary stream to buffer before FormData append', url: 'https://github.com/n8n-io/n8n/pull/26530', merged: true }
     ],
     date: '2026'
   },
@@ -47,7 +54,7 @@ const contributions = [
     description: 'An orchestration engine for background tasks, AI agents, and durable workflows',
     prs: [
       { title: 'Reported CVE-2026-42572: cross-tenant information disclosure in listTasksByDAGIds', url: 'https://github.com/hatchet-dev/hatchet/security/advisories/GHSA-55gc-6fmc-fpx9' },
-      { title: 'Fix: persist dashboard column visibility across reloads', url: 'https://github.com/hatchet-dev/hatchet/pull/3844' }
+      { title: 'Fix: persist dashboard column visibility across reloads', url: 'https://github.com/hatchet-dev/hatchet/pull/3844', merged: true }
     ],
     date: '2026'
   },
@@ -55,7 +62,7 @@ const contributions = [
     name: 'Dokploy',
     description: 'Open Source Alternative to Vercel, Netlify and Heroku.',
     prs: [
-      { title: 'Fix: stop leaking Drizzle SQL queries in webhook error responses', url: 'https://github.com/Dokploy/dokploy/pull/4281' }
+      { title: 'Fix: stop leaking Drizzle SQL queries in webhook error responses', url: 'https://github.com/Dokploy/dokploy/pull/4281', merged: true }
     ],
     date: '2026'
   },
@@ -63,7 +70,7 @@ const contributions = [
     name: 'BerriAI (YC)',
     description: 'Python SDK to call 100+ LLM providers with unified APIs, cost tracking, and guardrails',
     prs: [
-      { title: 'Fix: Gemini Flash 2.0 implementation is not returning the logprobs', url: 'https://github.com/BerriAI/litellm/pull/9713' }
+      { title: 'Fix: Gemini Flash 2.0 implementation is not returning the logprobs', url: 'https://github.com/BerriAI/litellm/pull/9713', merged: true }
     ],
     date: '2025'
   },
@@ -71,7 +78,7 @@ const contributions = [
     name: 'Stylelint',
     description: 'A mighty CSS linter that helps you avoid errors and enforce conventions',
     prs: [
-      { title: 'Fix: custom-property-no-missing-var-function false positives for style query in if() function', url: 'https://github.com/stylelint/stylelint/pull/8813' }
+      { title: 'Fix: custom-property-no-missing-var-function false positives for style query in if() function', url: 'https://github.com/stylelint/stylelint/pull/8813', merged: true }
     ],
     date: '2025'
   },
@@ -79,7 +86,7 @@ const contributions = [
     name: 'Ecma TC39',
     description: 'Ecma TC39 is the standards committee that designs and maintains the official JavaScript language specification',
     prs: [
-      { title: 'Editorial: use typical phrasing for Agent Record field access', url: 'https://github.com/tc39/ecma262/pull/3704' }
+      { title: 'Editorial: use typical phrasing for Agent Record field access', url: 'https://github.com/tc39/ecma262/pull/3704', merged: true }
     ],
     date: '2025'
   },
@@ -88,8 +95,8 @@ const contributions = [
     description: 'JavaScript and TypeScript runtime, written in Rust and powered by the Nova engine',
     prs: [
       { title: 'Issue: Proper clipping in Canvas renderer', url: 'https://github.com/tryandromeda/andromeda/issues/154' },
-      { title: 'Feat: implement missing store verbose/strict in compiled binary', url: 'https://github.com/tryandromeda/andromeda/pull/172' },
-      { title: 'Feat: implement profile, profileEnd and timeStamp console methods', url: 'https://github.com/tryandromeda/andromeda/pull/184' }
+      { title: 'Feat: implement missing store verbose/strict in compiled binary', url: 'https://github.com/tryandromeda/andromeda/pull/172', merged: true },
+      { title: 'Feat: implement profile, profileEnd and timeStamp console methods', url: 'https://github.com/tryandromeda/andromeda/pull/184', merged: true }
     ],
     date: '2025'
   },
@@ -97,7 +104,7 @@ const contributions = [
     name: 'Meilisearch',
     description: 'Powerful, fast, and an easy to use search engine',
     prs: [
-      { title: 'Added updateDocumentsCsv(string docs, string primaryKey)', url: 'https://github.com/meilisearch/meilisearch-python/pull/654' }
+      { title: 'Added updateDocumentsCsv(string docs, string primaryKey)', url: 'https://github.com/meilisearch/meilisearch-python/pull/654', merged: true }
     ],
     date: '2023'
   },
@@ -105,7 +112,7 @@ const contributions = [
     name: 'ToolJet',
     description: 'Open-source low-code application development platform for building and deploying business applications',
     prs: [
-      { title: 'Documentation bug fix', url: 'https://github.com/ToolJet/ToolJet/pull/5376' }
+      { title: 'Documentation bug fix', url: 'https://github.com/ToolJet/ToolJet/pull/5376', merged: true }
     ],
     date: '2023'
   },
@@ -113,7 +120,7 @@ const contributions = [
     name: 'Amplication',
     description: 'Open-source backend development platform. Build production-ready services without wasting time on repetitive coding',
     prs: [
-      { title: 'Docs: grammatical errors in the readme', url: 'https://github.com/amplication/amplication/pull/7154' }
+      { title: 'Docs: grammatical errors in the readme', url: 'https://github.com/amplication/amplication/pull/7154', merged: true }
     ],
     date: '2023'
   },
@@ -121,11 +128,16 @@ const contributions = [
     name: 'Litefy',
     description: 'A lightweight Spotify client',
     prs: [
-      { title: 'Added Bengali language support', url: 'https://github.com/mathkruger/litefy/pull/100' }
+      { title: 'Added Bengali language support', url: 'https://github.com/mathkruger/litefy/pull/100', merged: true }
     ],
     date: '2023'
   },
 ];
+
+const mergedPRCount = contributions.reduce(
+  (count, project) => count + project.prs.filter((pr) => pr.merged).length,
+  0
+);
 
 // Owners for pending rows that have no advisory link yet.
 const pendingOwners: Record<string, string> = {
@@ -331,7 +343,7 @@ export default function ContributionsPage() {
             <div className="mb-8 flex items-center gap-6 border-b border-gray-200 dark:border-gray-800">
               {([
                 { key: 'security', label: 'Security', count: securityFindings.length },
-                { key: 'pr', label: 'Pull Requests', count: contributions.length },
+                { key: 'pr', label: 'Pull Requests', count: mergedPRCount },
               ] as const).map((t) => (
                 <button
                   key={t.key}
