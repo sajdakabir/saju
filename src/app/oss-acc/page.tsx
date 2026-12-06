@@ -87,6 +87,7 @@ const contributions = [
     name: 'Andromeda',
     description: 'JavaScript and TypeScript runtime, written in Rust and powered by the Nova engine',
     prs: [
+      { title: 'Issue: Proper clipping in Canvas renderer', url: 'https://github.com/tryandromeda/andromeda/issues/154' },
       { title: 'Feat: implement missing store verbose/strict in compiled binary', url: 'https://github.com/tryandromeda/andromeda/pull/172' },
       { title: 'Feat: implement profile, profileEnd and timeStamp console methods', url: 'https://github.com/tryandromeda/andromeda/pull/184' }
     ],
