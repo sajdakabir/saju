@@ -17,6 +17,14 @@ type Contribution = {
 
 const contributions: Contribution[] = [
   {
+    name: 'LanceDB',
+    description: 'An open-source database for AI applications',
+    prs: [
+      { title: 'Fix: handle tuple and image inputs in async search', url: 'https://github.com/lancedb/lancedb/pull/5466', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'Pangolin',
     description: 'Networking and security platform providing secure access to apps, infrastructure, and AI workloads',
     prs: [
