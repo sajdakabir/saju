@@ -33,14 +33,6 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
-    name: 'FerroReport',
-    description: 'Report engine in Rust for generating PDF, Excel, Word, ODS, and HTML documents',
-    prs: [
-      { title: 'Austrian month names for German in Italy', url: 'https://github.com/cristianEncarnacion/ferroreport/pull/251', merged: true }
-    ],
-    date: '2026'
-  },
-  {
     name: 'LanceDB',
     description: 'An open-source database for AI applications',
     prs: [
@@ -95,6 +87,14 @@ const contributions: Contribution[] = [
     description: 'Open Source Alternative to Vercel, Netlify and Heroku.',
     prs: [
       { title: 'Fix: stop leaking Drizzle SQL queries in webhook error responses', url: 'https://github.com/Dokploy/dokploy/pull/4281', merged: true }
+    ],
+    date: '2026'
+  },
+  {
+    name: 'FerroReport',
+    description: 'Report engine in Rust for generating PDF, Excel, Word, ODS, and HTML documents',
+    prs: [
+      { title: 'Austrian month names for German in Italy', url: 'https://github.com/cristianEncarnacion/ferroreport/pull/251', merged: true }
     ],
     date: '2026'
   },
