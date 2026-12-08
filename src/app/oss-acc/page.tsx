@@ -17,6 +17,30 @@ type Contribution = {
 
 const contributions: Contribution[] = [
   {
+    name: 'Apache Superset',
+    description: 'Data visualization and exploration platform',
+    prs: [
+      { title: 'Fix: preserve section headers across control panel renders', url: 'https://github.com/apache/superset/pull/46990', merged: true }
+    ],
+    date: '2026'
+  },
+  {
+    name: 'Fleet',
+    description: 'Open device management platform',
+    prs: [
+      { title: 'Show an empty state for unmatched VPP fleet searches', url: 'https://github.com/fleetdm/fleet/pull/60467', merged: true }
+    ],
+    date: '2026'
+  },
+  {
+    name: 'FerroReport',
+    description: 'Report engine in Rust for generating PDF, Excel, Word, ODS, and HTML documents',
+    prs: [
+      { title: 'Austrian month names for German in Italy', url: 'https://github.com/cristianEncarnacion/ferroreport/pull/251', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'LanceDB',
     description: 'An open-source database for AI applications',
     prs: [
