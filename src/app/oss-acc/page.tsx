@@ -235,6 +235,7 @@ type SecurityFinding = {
 
 // Coordinated disclosures reported via zerotrail — public security advisories.
 const securityFindings: SecurityFinding[] = [
+  { id: 'GHSA-5x6m-5jx3-q68p', date: 'Dec 8, 2026', project: 'jsonata', title: 'Crafted calls to $pad, $length, and $substring can exhaust memory and stop the process', severity: 'Medium', cvss: '5.9', href: 'https://github.com/jsonata-js/jsonata/security/advisories/GHSA-5x6m-5jx3-q68p', published: true },
   { id: 'GHSA-m2p9-gxm9-48qv', date: 'Dec 4, 2026', project: 'paseo', title: 'Compromised relay can replay recorded sessions over legacy unprotected relay mode', severity: 'High', cvss: '7.4', href: 'https://github.com/getpaseo/paseo/security/advisories/GHSA-m2p9-gxm9-48qv', published: true },
   { id: 'GHSA-cm7r-f7h3-q33p', date: 'Nov 19, 2026', project: 'appsmith', title: 'SQL injection in datasource filters allows server-side file reads and writes', severity: 'High', cvss: '8.3', href: 'https://github.com/appsmithorg/appsmith/security/advisories/GHSA-cm7r-f7h3-q33p', published: true },
   { id: 'GHSA-3pr6-pcvv-9jrp', date: 'Nov 19, 2026', project: 'pangolin', title: 'Unauthenticated internal API route exposes decrypted OIDC client credentials', severity: 'High', cvss: '7.4', href: 'https://github.com/fosrl/pangolin/security/advisories/GHSA-3pr6-pcvv-9jrp', published: true },
