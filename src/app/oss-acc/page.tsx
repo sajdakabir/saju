@@ -235,6 +235,7 @@ type SecurityFinding = {
 
 // Coordinated disclosures reported via zerotrail — public security advisories.
 const securityFindings: SecurityFinding[] = [
+  { id: 'GHSA-wqg7-2x53-gjxf', date: 'Dec 11, 2026', project: 'changedetection.io', title: 'SSRF via notification URLs bypasses all private IP validation applied to watch URLs', severity: 'High', cvss: '8.6', href: 'https://github.com/dgtlmoon/changedetection.io/security/advisories/GHSA-wqg7-2x53-gjxf', published: true },
   { id: 'GHSA-5x6m-5jx3-q68p', date: 'Dec 8, 2026', project: 'jsonata', title: 'Crafted calls to $pad, $length, and $substring can exhaust memory and stop the process', severity: 'Medium', cvss: '5.9', href: 'https://github.com/jsonata-js/jsonata/security/advisories/GHSA-5x6m-5jx3-q68p', published: true },
   { id: 'GHSA-m2p9-gxm9-48qv', date: 'Dec 4, 2026', project: 'paseo', title: 'Compromised relay can replay recorded sessions over legacy unprotected relay mode', severity: 'High', cvss: '7.4', href: 'https://github.com/getpaseo/paseo/security/advisories/GHSA-m2p9-gxm9-48qv', published: true },
   { id: 'GHSA-cm7r-f7h3-q33p', date: 'Nov 19, 2026', project: 'appsmith', title: 'SQL injection in datasource filters allows server-side file reads and writes', severity: 'High', cvss: '8.3', href: 'https://github.com/appsmithorg/appsmith/security/advisories/GHSA-cm7r-f7h3-q33p', published: true },
