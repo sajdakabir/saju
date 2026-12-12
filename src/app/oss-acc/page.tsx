@@ -25,6 +25,14 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'Pipecat',
+    description: 'Framework for building voice and multimodal conversational AI',
+    prs: [
+      { title: 'Keep Kokoro and Moonshine settings tests offline', url: 'https://github.com/pipecat-ai/pipecat/pull/7269', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'Fleet',
     description: 'Open device management platform',
     prs: [
