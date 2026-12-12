@@ -53,7 +53,8 @@ const contributions: Contribution[] = [
     description: 'Self-hosted, model-agnostic AI system for autonomous penetration testing with evidence-backed findings',
     prs: [
       { title: 'Record task target gate changes in activity history', url: 'https://github.com/BaaRai/ARTEX/pull/816', merged: true },
-      { title: 'Docs: clarify v0.7.0 startup behavior during restore rehearsals', url: 'https://github.com/BaaRai/ARTEX/pull/818', merged: true }
+      { title: 'Docs: clarify v0.7.0 startup behavior during restore rehearsals', url: 'https://github.com/BaaRai/ARTEX/pull/818', merged: true },
+      { title: 'Fix: keep tasks when sandbox cleanup fails', url: 'https://github.com/BaaRai/ARTEX/pull/1175', merged: true }
     ],
     date: '2026'
   },
