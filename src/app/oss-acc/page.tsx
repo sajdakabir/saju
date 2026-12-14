@@ -182,6 +182,7 @@ const mergedPRCount = contributions.reduce(
 
 // Owners for pending rows that have no advisory link yet.
 const pendingOwners: Record<string, string> = {
+  odysseus: 'odysseus-dev',
   spicedb: 'authzed',
   nanoclaw: 'nanocoai',
   hyperswitch: 'juspay',
@@ -306,6 +307,7 @@ const securityFindings: SecurityFinding[] = [
   { id: 'PR-7772', date: 'Apr 27, 2026', project: 'tiptap', title: 'Stored XSS in @tiptap/static-renderer — missing HTML escaping in serializeAttrsToHTMLString() and text-node rendering', severity: 'Medium', cvss: '', href: 'https://github.com/ueberdosis/tiptap/pull/7772', published: true },
 
   // Reported findings awaiting public disclosure.
+  { id: 'Reserved', date: '', project: 'odysseus', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'spicedb', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'nanoclaw', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'nanoclaw', title: 'Pending disclosure', severity: 'High', cvss: '', href: '', published: false },
