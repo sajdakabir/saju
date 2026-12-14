@@ -245,6 +245,7 @@ type SecurityFinding = {
 
 // Coordinated disclosures reported via zerotrail — public security advisories.
 const securityFindings: SecurityFinding[] = [
+  { id: 'GHSA-6qhq-x5q6-h5cm', date: 'Dec 14, 2026', project: 'spicedb', title: 'LookupSubjects enumerates an excluded (banned) subject as authorized', severity: 'Medium', cvss: '6.5', href: 'https://github.com/authzed/spicedb/security/advisories/GHSA-6qhq-x5q6-h5cm', published: true },
   { id: 'GHSA-wqg7-2x53-gjxf', date: 'Dec 11, 2026', project: 'changedetection.io', title: 'SSRF via notification URLs bypasses all private IP validation applied to watch URLs', severity: 'High', cvss: '8.6', href: 'https://github.com/dgtlmoon/changedetection.io/security/advisories/GHSA-wqg7-2x53-gjxf', published: true },
   { id: 'GHSA-5x6m-5jx3-q68p', date: 'Dec 8, 2026', project: 'jsonata', title: 'Crafted calls to $pad, $length, and $substring can exhaust memory and stop the process', severity: 'Medium', cvss: '5.9', href: 'https://github.com/jsonata-js/jsonata/security/advisories/GHSA-5x6m-5jx3-q68p', published: true },
   { id: 'GHSA-m2p9-gxm9-48qv', date: 'Dec 4, 2026', project: 'paseo', title: 'Compromised relay can replay recorded sessions over legacy unprotected relay mode', severity: 'High', cvss: '7.4', href: 'https://github.com/getpaseo/paseo/security/advisories/GHSA-m2p9-gxm9-48qv', published: true },
@@ -308,7 +309,6 @@ const securityFindings: SecurityFinding[] = [
 
   // Reported findings awaiting public disclosure.
   { id: 'Reserved', date: '', project: 'odysseus', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
-  { id: 'Reserved', date: '', project: 'spicedb', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'nanoclaw', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'nanoclaw', title: 'Pending disclosure', severity: 'High', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'hyperswitch', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
