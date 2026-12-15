@@ -17,6 +17,23 @@ type Contribution = {
 
 const contributions: Contribution[] = [
   {
+    name: 'LanceDB',
+    description: 'An open-source database for AI applications',
+    prs: [
+      { title: 'Fix: handle tuple and image inputs in async search', url: 'https://github.com/lancedb/lancedb/pull/5466', merged: true },
+      { title: 'Fix(node): respect the OpenAI embedding request token limit', url: 'https://github.com/lancedb/lancedb/pull/5790', merged: true }
+    ],
+    date: '2026'
+  },
+  {
+    name: 'Pangolin',
+    description: 'Networking and security platform providing secure access to apps, infrastructure, and AI workloads',
+    prs: [
+      { title: 'Show a fallback cursor for browser VNC sessions', url: 'https://github.com/fosrl/pangolin/pull/4234', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'AnythingLLM',
     description: 'All-in-one AI app for chatting with your documents',
     prs: [
@@ -53,23 +70,6 @@ const contributions: Contribution[] = [
     description: 'Open device management platform',
     prs: [
       { title: 'Show an empty state for unmatched VPP fleet searches', url: 'https://github.com/fleetdm/fleet/pull/60467', merged: true }
-    ],
-    date: '2026'
-  },
-  {
-    name: 'LanceDB',
-    description: 'An open-source database for AI applications',
-    prs: [
-      { title: 'Fix: handle tuple and image inputs in async search', url: 'https://github.com/lancedb/lancedb/pull/5466', merged: true },
-      { title: 'Fix(node): respect the OpenAI embedding request token limit', url: 'https://github.com/lancedb/lancedb/pull/5790', merged: true }
-    ],
-    date: '2026'
-  },
-  {
-    name: 'Pangolin',
-    description: 'Networking and security platform providing secure access to apps, infrastructure, and AI workloads',
-    prs: [
-      { title: 'Show a fallback cursor for browser VNC sessions', url: 'https://github.com/fosrl/pangolin/pull/4234', merged: true }
     ],
     date: '2026'
   },
