@@ -17,6 +17,14 @@ type Contribution = {
 
 const contributions: Contribution[] = [
   {
+    name: 'AnythingLLM',
+    description: 'All-in-one AI app for chatting with your documents',
+    prs: [
+      { title: 'Fix(i18n): restore agent skill links in 12 locales', url: 'https://github.com/Mintplex-Labs/anything-llm/pull/7666', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'OpenReplay',
     description: 'Open-source session replay and product analytics',
     prs: [
