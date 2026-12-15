@@ -17,6 +17,14 @@ type Contribution = {
 
 const contributions: Contribution[] = [
   {
+    name: 'OpenReplay',
+    description: 'Open-source session replay and product analytics',
+    prs: [
+      { title: 'Fix(ui): keep long URLs from widening the replay player', url: 'https://github.com/openreplay/openreplay/pull/5373', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'Apache Superset',
     description: 'Data visualization and exploration platform',
     prs: [
