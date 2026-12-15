@@ -44,7 +44,8 @@ const contributions: Contribution[] = [
     name: 'LanceDB',
     description: 'An open-source database for AI applications',
     prs: [
-      { title: 'Fix: handle tuple and image inputs in async search', url: 'https://github.com/lancedb/lancedb/pull/5466', merged: true }
+      { title: 'Fix: handle tuple and image inputs in async search', url: 'https://github.com/lancedb/lancedb/pull/5466', merged: true },
+      { title: 'Fix(node): respect the OpenAI embedding request token limit', url: 'https://github.com/lancedb/lancedb/pull/5790', merged: true }
     ],
     date: '2026'
   },
