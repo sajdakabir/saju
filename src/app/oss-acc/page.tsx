@@ -34,6 +34,14 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'fast-axolotl',
+    description: 'Rust extensions for Axolotl data pipelines',
+    prs: [
+      { title: 'Add Hypothesis tests for packing and padding and fix dropped tokens in long sequences', url: 'https://github.com/neul-labs/fast-axolotl/pull/27', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'AnythingLLM',
     description: 'All-in-one AI app for chatting with your documents',
     prs: [
