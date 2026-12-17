@@ -50,6 +50,15 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'Valdi (Snapchat)',
+    description: 'Snapchat’s cross-platform framework for building native applications with TypeScript',
+    prs: [
+      { title: 'Fix nested optional string generation in Rust', url: 'https://github.com/Snapchat/Valdi/commit/dfe377131c2308d34b5db1d4c295ccc7fe99db2d', merged: true },
+      { title: 'Fix reserved keyword escaping in Rust identifiers', url: 'https://github.com/Snapchat/Valdi/commit/9568fa3f7e76da6b06fca11aa61e012068d7dd8c', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'OpenReplay',
     description: 'Open-source session replay and product analytics',
     prs: [
