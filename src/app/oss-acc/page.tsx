@@ -34,6 +34,14 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'Lago',
+    description: 'Open-source metering and usage-based billing platform',
+    prs: [
+      { title: 'Fix(mcp): prevent automatic retries and flag unknown write outcomes', url: 'https://github.com/getlago/lago-agent-toolkit/pull/80', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'fast-axolotl',
     description: 'Rust extensions for Axolotl data pipelines',
     prs: [
