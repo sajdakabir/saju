@@ -42,6 +42,14 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'gql-go',
+    description: 'GraphQL for Go, the community-maintained continuation of graphql-go/graphql',
+    prs: [
+      { title: 'Fix: require exactly one collected subscription root field', url: 'https://github.com/gql-go/graphql/pull/371', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'AnythingLLM',
     description: 'All-in-one AI app for chatting with your documents',
     prs: [
