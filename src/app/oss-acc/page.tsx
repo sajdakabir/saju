@@ -295,6 +295,7 @@ type SecurityFinding = {
 
 // Coordinated disclosures reported via zerotrail — public security advisories.
 const securityFindings: SecurityFinding[] = [
+  { id: 'CVE-2026-155144', date: 'Dec 17, 2026', project: 'signoz', title: 'Authenticated server-side request forgery via SigNoz notification channels', severity: 'Critical', cvss: '9.1', href: 'https://github.com/SigNoz/signoz/security/advisories/GHSA-6h9w-5w6x-28w4', published: true },
   { id: 'GHSA-pj42-fq5j-7r6f', date: 'Dec 16, 2026', project: 'odysseus', title: 'Model-serving observability tools missing from non-admin gates, exposing the admin-only serve/shell surface', severity: 'Medium', cvss: '', href: 'https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-pj42-fq5j-7r6f', published: true },
   { id: 'GHSA-xffh-vgvr-5fpf', date: 'Dec 14, 2026', project: 'phoenix', title: 'Low-privileged user exfiltrates deployment-global provider API keys via the playground custom base_url', severity: 'Medium', cvss: '4.9', href: 'https://github.com/Arize-ai/phoenix/security/advisories/GHSA-xffh-vgvr-5fpf', published: true },
   { id: 'GHSA-6qhq-x5q6-h5cm', date: 'Dec 14, 2026', project: 'spicedb', title: 'LookupSubjects enumerates an excluded (banned) subject as authorized', severity: 'Medium', cvss: '6.5', href: 'https://github.com/authzed/spicedb/security/advisories/GHSA-6qhq-x5q6-h5cm', published: true },
