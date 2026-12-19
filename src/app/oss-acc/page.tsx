@@ -233,6 +233,7 @@ const mergedPRCount = contributions.reduce(
 // Owners for pending rows that have no advisory link yet.
 const pendingOwners: Record<string, string> = {
   odysseus: 'odysseus-dev',
+  khoj: 'khoj-ai',
   spicedb: 'authzed',
   nanoclaw: 'nanocoai',
   hyperswitch: 'juspay',
@@ -374,6 +375,7 @@ const securityFindings: SecurityFinding[] = [
   { id: 'Reserved', date: '', project: 'kavita', title: 'Pending disclosure', severity: 'High', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'hatchet', title: 'Pending disclosure', severity: 'High', cvss: '', href: '', published: false },
   { id: 'Reserved', date: '', project: 'pipecat', title: 'Pending disclosure', severity: 'Medium', cvss: '', href: '', published: false },
+  { id: 'Reserved', date: '', project: 'khoj', title: 'Pending disclosure', severity: 'Critical', cvss: '', href: '', published: false },
 ];
 
 const sevStyle: Record<Severity, string> = {
