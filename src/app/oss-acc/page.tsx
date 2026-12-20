@@ -117,6 +117,22 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'Qdrant',
+    description: 'High-performance, massive-scale vector database and vector search engine',
+    prs: [
+      { title: 'Issue: set_payload stores null values on a point whose payload was cleared', url: 'https://github.com/qdrant/qdrant/issues/12029' }
+    ],
+    date: '2026'
+  },
+  {
+    name: 'Mistle',
+    description: 'Open-source background agents',
+    prs: [
+      { title: 'Issue: UTC is missing from schedule timezone pickers', url: 'https://github.com/mistlehq/mistle/issues/3265' }
+    ],
+    date: '2026'
+  },
+  {
     name: 'FastMCP',
     description: 'The fast, Pythonic way to build MCP servers and clients',
     prs: [
