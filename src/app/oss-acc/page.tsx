@@ -34,6 +34,14 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'Meilisearch Swift',
+    description: 'Swift SDK for the Meilisearch search engine',
+    prs: [
+      { title: 'Add custom metadata support for document tasks', url: 'https://github.com/meilisearch/meilisearch-swift/pull/542', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'Orca',
     description: 'Run a fleet of coding agents with your own subscription, on desktop, mobile and remote runtime',
     prs: [
