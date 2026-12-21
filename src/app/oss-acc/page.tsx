@@ -34,6 +34,14 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'Orca',
+    description: 'Run a fleet of coding agents with your own subscription, on desktop, mobile and remote runtime',
+    prs: [
+      { title: 'Fix(orchestration): hold an ask’s unanswered notice until the coordinator turn that read it', url: 'https://github.com/stablyai/orca/pull/74977', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'Lago',
     description: 'Open-source metering and usage-based billing platform',
     prs: [
