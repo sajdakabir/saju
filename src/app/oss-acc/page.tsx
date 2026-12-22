@@ -50,6 +50,14 @@ const contributions: Contribution[] = [
     date: '2026'
   },
   {
+    name: 'OpenAI CS Agents Demo',
+    description: 'Customer service demo built with the OpenAI Agents SDK',
+    prs: [
+      { title: 'Credited: tell customers when their seat changed or was already assigned', url: 'https://github.com/openai/openai-cs-agents-demo/pull/62' }
+    ],
+    date: '2026'
+  },
+  {
     name: 'Lago',
     description: 'Open-source metering and usage-based billing platform',
     prs: [
