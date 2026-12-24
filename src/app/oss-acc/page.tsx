@@ -193,7 +193,8 @@ const contributions: Contribution[] = [
     name: 'Dokploy',
     description: 'Open Source Alternative to Vercel, Netlify and Heroku.',
     prs: [
-      { title: 'Fix: stop leaking Drizzle SQL queries in webhook error responses', url: 'https://github.com/Dokploy/dokploy/pull/4281', merged: true }
+      { title: 'Fix: stop leaking Drizzle SQL queries in webhook error responses', url: 'https://github.com/Dokploy/dokploy/pull/4281', merged: true },
+      { title: 'Fix(webhooks): match Docker image references with numeric tags', url: 'https://github.com/Dokploy/dokploy/pull/6261', merged: true }
     ],
     date: '2026'
   },
