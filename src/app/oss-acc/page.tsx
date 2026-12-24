@@ -17,6 +17,14 @@ type Contribution = {
 
 const contributions: Contribution[] = [
   {
+    name: 'PlanetScale CLI',
+    description: 'The CLI for PlanetScale Database',
+    prs: [
+      { title: 'Show a network hint when connect or shell loses the proxy connection', url: 'https://github.com/planetscale/cli/pull/1619', merged: true }
+    ],
+    date: '2026'
+  },
+  {
     name: 'LanceDB',
     description: 'An open-source database for AI applications',
     prs: [
@@ -185,7 +193,8 @@ const contributions: Contribution[] = [
     name: 'Dokploy',
     description: 'Open Source Alternative to Vercel, Netlify and Heroku.',
     prs: [
-      { title: 'Fix: stop leaking Drizzle SQL queries in webhook error responses', url: 'https://github.com/Dokploy/dokploy/pull/4281', merged: true }
+      { title: 'Fix: stop leaking Drizzle SQL queries in webhook error responses', url: 'https://github.com/Dokploy/dokploy/pull/4281', merged: true },
+      { title: 'Fix(webhooks): match Docker image references with numeric tags', url: 'https://github.com/Dokploy/dokploy/pull/6261', merged: true }
     ],
     date: '2026'
   },
